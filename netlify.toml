@@ -1,3 +1,33 @@
 [build]
   publish = "."
   functions = "netlify/functions"
+
+[[redirects]]
+  from = "/num-calendar-privacy-policy"
+  to = "/num-calendar-privacy-policy.html"
+  status = 200
+
+[[redirects]]
+  from = "/NUM-Calendar-privacy-policy.html"
+  to = "/num-calendar-privacy-policy.html"
+  status = 200
+
+[[redirects]]
+  from = "/num-calendar-terms-of-use"
+  to = "/NUM-Calendar-terms-of-use.html"
+  status = 200
+
+[[redirects]]
+  from = "/num-calendar-terms-of-use.html"
+  to = "/NUM-Calendar-terms-of-use.html"
+  status = 200
+
+[[redirects]]
+  from = "/NUM-Calendar-privacy-polycy"
+  to = "/num-calendar-privacy-policy"
+  status = 301
+
+[[redirects]]
+  from = "/NUM-Calendar-privacy-polycy.html"
+  to = "/num-calendar-privacy-policy"
+  status = 301
