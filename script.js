@@ -491,8 +491,12 @@ function changeLanguage(lang) {
         ogLocale.setAttribute('content', locales[lang] || 'uk_UA');
     }
 
-    // Compatibility calculator: refresh month labels in dropdowns and forecast result text
+    // Compatibility calculator: home links follow the current language version
     if (document.body && document.body.getAttribute('data-page') === 'compat') {
+        const homeHref = lang === 'en' ? '/en/' : lang === 'ru' ? '/ru/' : '/';
+        document.querySelectorAll('a.footer-home-link, a[data-i18n="nav.home"], a[data-home-link]').forEach(function (link) {
+            link.setAttribute('href', homeHref);
+        });
         fillCompatDateSelects(lang);
         var forecastResultEl = document.getElementById('compat-forecast-result');
         if (forecastResultEl && forecastResultEl.style.display === 'block') {
