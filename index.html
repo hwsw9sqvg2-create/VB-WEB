@@ -60,229 +60,372 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": "https://psynumerology.com/#website",
-      "url": "https://psynumerology.com",
-      "name": "Валентина Балацька - Психолог Онлайн",
-      "inLanguage": ["uk", "ru", "en"],
-      "description": "Практикуючий психолог онлайн, спеціаліст з нумерології та символізму. КПТ, сімейні розстановки. Калькулятор сумісності за датою народження."
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Валентина Балацька",
-      "alternateName": "Valentyna Balatska",
-      "jobTitle": "Практикуючий психолог, Спеціаліст з нумерології та символізму",
-      "description": "Практикуючий психолог онлайн Україна. Спеціаліст з нумерології та символізму. Когнітивно-поведінкова терапія (КПТ), сімейні системні розстановки.",
-      "url": "https://psynumerology.com",
-      "image": "https://psynumerology.com/images/5e6dd9ab-bacf-41f5-b5f1-0d10e97d05f4.JPG",
-      "email": "valentina@psynumerology.com",
-      "telephone": "+380968158442",
-      "sameAs": [
-        "https://www.instagram.com/psy_valentyna_balatska/"
-      ],
-      "knowsAbout": [
-        "Психологія",
-        "Нумерологія",
-        "Символізм",
-        "Когнітивно-поведінкова терапія",
-        "Сімейні системні розстановки",
-        "Психологічна консультація",
-        "Психологічна терапія",
-        "Психологічна підтримка"
-      ],
-      "hasCredential": [
+      "@graph": [
         {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "Дипломований психолог",
-          "recognizedBy": {
-            "@type": "Organization",
+          "@type": "WebSite",
+          "@id": "https://psynumerology.com/#website",
+          "url": "https://psynumerology.com/",
+          "name": "PsyNumerology",
+          "inLanguage": [
+            "uk",
+            "en",
+            "ru"
+          ],
+          "publisher": {
+            "@id": "https://psynumerology.com/#person"
+          }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://psynumerology.com/#person",
+          "name": "Валентина Балацька",
+          "alternateName": [
+            "Valentyna Balatska",
+            "Валентина Балацкая"
+          ],
+          "jobTitle": "Практикуючий психолог, КПТ-терапевт, спеціаліст з нумерології та символізму",
+          "url": "https://psynumerology.com/",
+          "image": "https://psynumerology.com/images/5e6dd9ab-bacf-41f5-b5f1-0d10e97d05f4.JPG",
+          "email": "valentina@psynumerology.com",
+          "telephone": "+380968158442",
+          "sameAs": [
+            "https://www.instagram.com/psy_valentyna_balatska/",
+            "https://apps.apple.com/us/app/num-calendar/id6755594678"
+          ],
+          "knowsAbout": [
+            "КПТ",
+            "Сімейні системні розстановки",
+            "Практична психологія",
+            "Нумерологія",
+            "Символізм"
+          ],
+          "alumniOf": {
+            "@type": "EducationalOrganization",
             "name": "Інститут післядипломної освіти ім. Тараса Шевченка"
-          }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "Сертифікат системно-феноменологічного підходу",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "UpPro School"
-          }
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "credentialCategory": "Когнітивно-поведінкова терапія (КПТ)",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "UpPro School"
-          }
-        }
-      ],
-      "offers": [
-        {
-          "@type": "Service",
-          "serviceType": "Індивідуальна психологічна консультація",
-          "description": "Онлайн консультація через ZOOM. Психологічна консультація, психологічна терапія, психологічна підтримка.",
-          "provider": {
-            "@type": "Person",
-            "name": "Валентина Балацька"
           },
-          "areaServed": {
-            "@type": "Country",
-            "name": "Україна"
-          },
-          "availableChannel": {
-            "@type": "ServiceChannel",
-            "serviceUrl": "https://zoom.us",
-            "serviceType": "Онлайн консультація"
-          },
-          "price": "2000",
-          "priceCurrency": "UAH"
-        },
-        {
-          "@type": "Service",
-          "serviceType": "Сімейні системні розстановки",
-          "description": "Індивідуальні та групові розстановки. Системно-феноменологічний підхід.",
-          "provider": {
-            "@type": "Person",
-            "name": "Валентина Балацька"
-          },
-          "areaServed": {
-            "@type": "Country",
-            "name": "Україна"
-          },
-          "availableChannel": {
-            "@type": "ServiceChannel",
-            "serviceUrl": "https://zoom.us",
-            "serviceType": "Онлайн консультація"
-          }
-        },
-        {
-          "@type": "Service",
-          "serviceType": "Нумерологічна консультація + діагностика та корекція через символізм",
-          "description": "Повний нумерологічний розбір, короткий прогноз на рік та діагностику і корекцію через символізм.",
-          "provider": {
-            "@type": "Person",
-            "name": "Валентина Балацька"
-          },
-          "areaServed": {
-            "@type": "Country",
-            "name": "Україна"
-          },
-          "price": "6300",
-          "priceCurrency": "UAH"
-        }
-      ]
-    }
-    </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "ProfessionalService",
-      "name": "Валентина Балацька - Психолог Онлайн",
-      "description": "Практикуючий психолог онлайн Україна. Спеціаліст з нумерології та символізму. Когнітивно-поведінкова терапія (КПТ), сімейні системні розстановки.",
-      "url": "https://psynumerology.com",
-      "image": "https://psynumerology.com/images/5e6dd9ab-bacf-41f5-b5f1-0d10e97d05f4.JPG",
-      "telephone": "+380968158442",
-      "email": "valentina@psynumerology.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "UA"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "Україна"
-      },
-      "serviceType": [
-        "Психологічна консультація",
-        "Психологічна терапія",
-        "Нумерологічна консультація",
-        "Сімейні системні розстановки",
-        "Когнітивно-поведінкова терапія"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Послуги психолога",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Індивідуальна психологічна консультація",
-              "description": "Онлайн консультація через ZOOM"
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Дипломований психолог",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Інститут післядипломної освіти ім. Тараса Шевченка"
+              }
             },
-            "price": "2000",
-            "priceCurrency": "UAH"
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Сімейні системні розстановки",
-              "description": "Індивідуальні та групові розстановки"
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Сертифікат системно-феноменологічного підходу",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "UpPro School"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Когнітивно-поведінкова терапія (КПТ)",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "UpPro School"
+              }
             }
+          ],
+          "knowsLanguage": [
+            "Ukrainian",
+            "Russian",
+            "English"
+          ]
+        },
+        {
+          "@type": [
+            "ProfessionalService",
+            "Service"
+          ],
+          "@id": "https://psynumerology.com/#service",
+          "name": "Валентина Балацька — психолог онлайн",
+          "description": "Практикуючий психолог онлайн. Спеціаліст з нумерології та символізму. Когнітивно-поведінкова терапія (КПТ), сімейні системні розстановки. Онлайн-консультації по всьому світу.",
+          "url": "https://psynumerology.com/",
+          "image": "https://psynumerology.com/images/5e6dd9ab-bacf-41f5-b5f1-0d10e97d05f4.JPG",
+          "telephone": "+380968158442",
+          "email": "valentina@psynumerology.com",
+          "provider": {
+            "@id": "https://psynumerology.com/#person"
           },
-          {
+          "areaServed": "Worldwide",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Послуги",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "url": "https://psynumerology.com/booking-private-session.html",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Індивідуальна психологічна консультація",
+                  "description": "Індивідуальна психологічна консультація, 60 хвилин, онлайн через Zoom.",
+                  "url": "https://psynumerology.com/booking-private-session.html",
+                  "provider": {
+                    "@id": "https://psynumerology.com/#person"
+                  },
+                  "areaServed": "Worldwide",
+                  "availableChannel": {
+                    "@type": "ServiceChannel",
+                    "serviceUrl": "https://zoom.us",
+                    "availableLanguage": [
+                      "Ukrainian",
+                      "Russian",
+                      "English"
+                    ]
+                  }
+                },
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "2000",
+                    "priceCurrency": "UAH"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "50",
+                    "priceCurrency": "USD"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "url": "https://psynumerology.com/",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Індивідуальна сімейна системна розстановка",
+                  "description": "Індивідуальна сімейна системна розстановка онлайн.",
+                  "url": "https://psynumerology.com/",
+                  "provider": {
+                    "@id": "https://psynumerology.com/#person"
+                  },
+                  "areaServed": "Worldwide",
+                  "availableChannel": {
+                    "@type": "ServiceChannel",
+                    "serviceUrl": "https://zoom.us",
+                    "availableLanguage": [
+                      "Ukrainian",
+                      "Russian",
+                      "English"
+                    ]
+                  }
+                },
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "4500",
+                    "priceCurrency": "UAH"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "100",
+                    "priceCurrency": "USD"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "url": "https://psynumerology.com/",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Групова сімейна системна розстановка",
+                  "description": "Групова сімейна системна розстановка онлайн.",
+                  "url": "https://psynumerology.com/",
+                  "provider": {
+                    "@id": "https://psynumerology.com/#person"
+                  },
+                  "areaServed": "Worldwide",
+                  "availableChannel": {
+                    "@type": "ServiceChannel",
+                    "serviceUrl": "https://zoom.us",
+                    "availableLanguage": [
+                      "Ukrainian",
+                      "Russian",
+                      "English"
+                    ]
+                  }
+                },
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "3000",
+                    "priceCurrency": "UAH"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "75",
+                    "priceCurrency": "USD"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "url": "https://psynumerology.com/",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Замісник",
+                  "description": "Участь замісником у сімейній системній розстановці онлайн.",
+                  "url": "https://psynumerology.com/",
+                  "provider": {
+                    "@id": "https://psynumerology.com/#person"
+                  },
+                  "areaServed": "Worldwide",
+                  "availableChannel": {
+                    "@type": "ServiceChannel",
+                    "serviceUrl": "https://zoom.us",
+                    "availableLanguage": [
+                      "Ukrainian",
+                      "Russian",
+                      "English"
+                    ]
+                  }
+                },
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "500",
+                    "priceCurrency": "UAH"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "15",
+                    "priceCurrency": "USD"
+                  }
+                ]
+              },
+              {
+                "@type": "Offer",
+                "url": "https://psynumerology.com/booking-numerology.html",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Нумерологічна консультація + діагностика та корекція через символізм",
+                  "description": "Нумерологічна консультація + діагностика та корекція через символізм, 60 хвилин.",
+                  "url": "https://psynumerology.com/booking-numerology.html",
+                  "provider": {
+                    "@id": "https://psynumerology.com/#person"
+                  },
+                  "areaServed": "Worldwide",
+                  "availableChannel": {
+                    "@type": "ServiceChannel",
+                    "serviceUrl": "https://zoom.us",
+                    "availableLanguage": [
+                      "Ukrainian",
+                      "Russian",
+                      "English"
+                    ]
+                  }
+                },
+                "priceSpecification": [
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "6300",
+                    "priceCurrency": "UAH"
+                  },
+                  {
+                    "@type": "UnitPriceSpecification",
+                    "price": "150",
+                    "priceCurrency": "USD"
+                  }
+                ]
+              }
+            ]
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+380968158442",
+            "email": "valentina@psynumerology.com",
+            "availableLanguage": [
+              "Ukrainian",
+              "Russian",
+              "English"
+            ]
+          }
+        },
+        {
+          "@type": "MobileApplication",
+          "@id": "https://psynumerology.com/#num-calendar",
+          "name": "NUM Calendar",
+          "description": "Енергія дня, практики усвідомленості та структурований КПТ-щоденник з експортом у PDF.",
+          "operatingSystem": "iOS 16.0 or later",
+          "applicationCategory": "LifestyleApplication",
+          "installUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
+          "downloadUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
+          "image": "https://psynumerology.com/images/num-calendar-icon.png",
+          "author": {
+            "@id": "https://psynumerology.com/#person"
+          },
+          "offers": {
             "@type": "Offer",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "Нумерологічна консультація + діагностика та корекція через символізм",
-              "description": "Повний нумерологічний розбір, короткий прогноз на рік та діагностику і корекцію через символізм"
+            "price": "2.99",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "WebApplication",
+          "@id": "https://psynumerology.com/#compatibility-calculator",
+          "name": "Калькулятор сумісності",
+          "description": "Розрахунок сумісності за двома датами народження, Аркан +/− і особистий прогноз за роками.",
+          "url": "https://psynumerology.com/compatibility-calculator.html",
+          "applicationCategory": "LifestyleApplication",
+          "operatingSystem": "All",
+          "browserRequirements": "Requires JavaScript",
+          "creator": {
+            "@id": "https://psynumerology.com/#person"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://psynumerology.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Як записатися на консультацію до психолога онлайн?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ви можете записатися на консультацію, зв'язавшись зі мною за телефоном +380 96 815 8442 або електронною поштою valentina@psynumerology.com. Консультації проводяться онлайн через ZOOM."
+              }
             },
-            "price": "6300",
-            "priceCurrency": "UAH"
-          }
-        ]
-      }
-    }
-    </script>
-    
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Як записатися на консультацію до психолога онлайн?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Ви можете записатися на консультацію, зв'язавшись зі мною за телефоном +380 96 815 8442 або електронною поштою valentina@psynumerology.com. Консультації проводяться онлайн через ZOOM."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Які послуги надає психолог онлайн?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Я надаю індивідуальні психологічні консультації, сімейні системні розстановки, нумерологічні консультації з діагностикою та корекцією через символізм. Всі консультації проводяться онлайн через ZOOM."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Що таке когнітивно-поведінкова терапія (КПТ)?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Когнітивно-поведінкова терапія (КПТ) - це метод психотерапії, який допомагає змінювати укорінене мислення та поведінку. Я використовую КПТ в своїй роботі для допомоги клієнтам тут і зараз."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Що таке сімейні системні розстановки?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Сімейні системні розстановки - це метод системно-феноменологічного підходу, який дозволяє піти в глибину і побачити першопричини життєвих проблем. Я провожу індивідуальні та групові розстановки онлайн."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Що включає нумерологічна консультація?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Нумерологічна консультація включає повний нумерологічний розбір, короткий прогноз на рік та діагностику і корекцію через символізм. Це комплексна послуга, яка допомагає зрозуміти ваші сильні сторони та вектори розвитку."
-          }
+            {
+              "@type": "Question",
+              "name": "Які послуги надає психолог онлайн?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Я надаю індивідуальні психологічні консультації, сімейні системні розстановки, нумерологічні консультації з діагностикою та корекцією через символізм. Всі консультації проводяться онлайн через ZOOM."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Що таке когнітивно-поведінкова терапія (КПТ)?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Когнітивно-поведінкова терапія (КПТ) - це метод психотерапії, який допомагає змінювати укорінене мислення та поведінку. Я використовую КПТ в своїй роботі для допомоги клієнтам тут і зараз."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Що таке сімейні системні розстановки?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Сімейні системні розстановки - це метод системно-феноменологічного підходу, який дозволяє піти в глибину і побачити першопричини життєвих проблем. Я проводжу індивідуальні та групові розстановки онлайн."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Що включає нумерологічна консультація?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Нумерологічна консультація включає повний нумерологічний розбір, короткий прогноз на рік та діагностику і корекцію через символізм. Це комплексна послуга, яка допомагає зрозуміти ваші сильні сторони та вектори розвитку."
+              }
+            }
+          ]
         }
       ]
     }
@@ -368,7 +511,7 @@
                 </div>
                 <div class="service-card">
                     <h3 data-i18n="services.webinar.title">Розстановки</h3>
-                    <p class="service-price" data-i18n="services.webinar.individual">Індивідуальна - 4200 грн</p>
+                    <p class="service-price" data-i18n="services.webinar.individual">Індивідуальна - 4500 грн</p>
                     <p class="service-price" data-i18n="services.webinar.group">Групова - 3000 грн</p>
                     <p class="service-price" data-i18n="services.webinar.substitute">Замісник - 500 грн</p>
                 </div>
@@ -511,7 +654,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p data-i18n="footer.text">© 2024 Валентина Балацька. Всі права захищені.</p>
+            <p data-i18n="footer.text">© 2026 Валентина Балацька. Всі права захищені.</p>
             <p style="margin-top: 0.5rem;"><a href="/compatibility-calculator.html" class="footer-compat-link" data-i18n-aria-label="nav.compatibility" aria-label="Калькулятор сумісності" title="Калькулятор сумісності"><span aria-hidden="true">🧮</span></a></p>
         </div>
     </footer>

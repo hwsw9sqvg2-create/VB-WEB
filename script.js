@@ -49,7 +49,7 @@ const translations = {
         'services.consultation.price': '2000 грн / одна година',
         'services.consultation.desc': 'онлайн консультація через ZOOM',
         'services.webinar.title': 'Розстановки',
-        'services.webinar.individual': 'Індивідуальна - 4200 грн',
+        'services.webinar.individual': 'Індивідуальна - 4500 грн',
         'services.webinar.group': 'Групова - 3000 грн',
         'services.webinar.substitute': 'Замісник - 500 грн',
         'services.training.title': 'Нумерологічна консультація + діагностика та корекція через символізм',
@@ -94,7 +94,7 @@ const translations = {
         'form.submit': 'Відправити повідомлення',
         
         // Footer
-        'footer.text': '© 2024 Валентина Балацька. Всі права захищені.',
+        'footer.text': '© 2026 Валентина Балацька. Всі права захищені.',
         
         // Booking Modal
         'booking.modal.title': 'Записатися на консультацію',
@@ -224,7 +224,7 @@ const translations = {
         'form.submit': 'Send message',
         
         // Footer
-        'footer.text': '© 2024 Valentyna Balatska. All rights reserved.',
+        'footer.text': '© 2026 Valentyna Balatska. All rights reserved.',
         
         // Booking Modal
         'booking.modal.title': 'Book a Consultation',
@@ -354,7 +354,7 @@ const translations = {
         'form.submit': 'Отправить сообщение',
         
         // Footer
-        'footer.text': '© 2024 Валентина Балацкая. Все права защищены.',
+        'footer.text': '© 2026 Валентина Балацкая. Все права защищены.',
         
         // Booking Modal
         'booking.modal.title': 'Записаться на консультацию',
