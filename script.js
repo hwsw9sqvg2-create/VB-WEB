@@ -391,8 +391,23 @@ const translations = {
     }
 };
 
-// Get current language from localStorage or default to Ukrainian
-let currentLang = localStorage.getItem('language') || 'uk';
+// Homepage language follows the URL so crawlers and direct visits see the page language.
+// Other pages keep the previous localStorage preference.
+function getInitialLanguage() {
+    var path = window.location.pathname || '/';
+    if (path.indexOf('/en/') === 0 || path === '/en') {
+        return 'en';
+    }
+    if (path.indexOf('/ru/') === 0 || path === '/ru') {
+        return 'ru';
+    }
+    if (path === '/' || path === '/index.html') {
+        return 'uk';
+    }
+    return localStorage.getItem('language') || 'uk';
+}
+
+let currentLang = getInitialLanguage();
 
 // Function to change language
 function changeLanguage(lang) {
@@ -440,7 +455,7 @@ function changeLanguage(lang) {
     const appStoreBadge = document.getElementById('appStoreBadge');
     if (appStoreBadge) {
         const badgeFile = lang === 'uk' ? 'appstore-badge-ua.svg' : lang === 'ru' ? 'appstore-badge-ru.svg' : 'appstore-badge-en.svg';
-        appStoreBadge.src = 'images/' + badgeFile;
+        appStoreBadge.src = '/images/' + badgeFile;
     }
 
     // Title and meta description per language (SEO, sharing)
@@ -677,6 +692,12 @@ document.addEventListener('DOMContentLoaded', () => {
         langButtons.forEach(button => {
             button.addEventListener('click', () => {
                 const lang = button.getAttribute('data-lang');
+                if (button.tagName === 'A') {
+                    if (lang) {
+                        localStorage.setItem('language', lang);
+                    }
+                    return;
+                }
                 changeLanguage(lang);
             });
         });

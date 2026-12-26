@@ -12,58 +12,77 @@ Sitemap: https://psynumerology.com/sitemap.xml
 # Allow all search engines
 User-agent: Googlebot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: Slurp
 Allow: /
+Disallow: /.netlify/
 
 User-agent: DuckDuckBot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: Baiduspider
 Allow: /
+Disallow: /.netlify/
 
 User-agent: Yandex
 Allow: /
+Disallow: /.netlify/
 
 # AI Assistants and Bots
 User-agent: anthropic-ai
 Allow: /
+Disallow: /.netlify/
 
 User-agent: google-ai
 Allow: /
+Disallow: /.netlify/
 
 User-agent: openai-gpt
 Allow: /
+Disallow: /.netlify/
 
 User-agent: perplexity-bot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /.netlify/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /.netlify/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: CCBot
 Allow: /
+Disallow: /.netlify/
 
 User-agent: anthropic-ai/1.0
 Allow: /
+Disallow: /.netlify/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /.netlify/

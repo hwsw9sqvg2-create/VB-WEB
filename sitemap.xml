@@ -3,12 +3,32 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <url>
         <loc>https://psynumerology.com/</loc>
-        <lastmod>2026-01-29</lastmod>
+        <lastmod>2026-12-26</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <xhtml:link rel="alternate" hreflang="uk" href="https://psynumerology.com/"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://psynumerology.com/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://psynumerology.com/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://psynumerology.com/en/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://psynumerology.com/ru/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://psynumerology.com/"/>
+    </url>
+    <url>
+        <loc>https://psynumerology.com/en/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://psynumerology.com/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://psynumerology.com/en/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://psynumerology.com/ru/"/>
+        <xhtml:link rel="alternate" hreflang="x-default" href="https://psynumerology.com/"/>
+    </url>
+    <url>
+        <loc>https://psynumerology.com/ru/</loc>
+        <lastmod>2026-12-26</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="uk" href="https://psynumerology.com/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://psynumerology.com/en/"/>
+        <xhtml:link rel="alternate" hreflang="ru" href="https://psynumerology.com/ru/"/>
         <xhtml:link rel="alternate" hreflang="x-default" href="https://psynumerology.com/"/>
     </url>
     <url>
@@ -34,10 +54,6 @@
         <lastmod>2026-02-25</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
-        <xhtml:link rel="alternate" hreflang="uk" href="https://psynumerology.com/compatibility-calculator.html"/>
-        <xhtml:link rel="alternate" hreflang="ru" href="https://psynumerology.com/compatibility-calculator.html"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://psynumerology.com/compatibility-calculator.html"/>
-        <xhtml:link rel="alternate" hreflang="x-default" href="https://psynumerology.com/compatibility-calculator.html"/>
     </url>
     <url>
         <loc>https://psynumerology.com/num-calendar-privacy-policy.html</loc>
@@ -52,4 +68,3 @@
         <priority>0.4</priority>
     </url>
 </urlset>
-
