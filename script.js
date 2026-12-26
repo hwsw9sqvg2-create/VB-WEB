@@ -53,7 +53,7 @@ const translations = {
         'services.webinar.group': 'Групова - 3000 грн',
         'services.webinar.substitute': 'Замісник - 500 грн',
         'services.training.title': 'Нумерологічна консультація + діагностика та корекція через символізм',
-        'services.training.price': '6300 грн',
+        'services.training.price': '6800 грн',
         'services.training.desc': 'Комплекс, який включає в себе повний нумерологічний розбір, короткий прогноз на рік та діагностику і корекцію через символізм.',
         
         // Qualifications
@@ -105,7 +105,7 @@ const translations = {
         'booking.confirmation': 'Потрібне підтвердження',
         'booking.selectTime': 'Обрати час',
         'booking.consultation2.title': 'Нумерологічна консультація + діагностика та корекція через символізм.',
-        'booking.consultation2.price': 'Вартість 6300 грн (150 USD)',
+        'booking.consultation2.price': 'Вартість 6800 грн (150 USD)',
         'booking.consultation2.desc': 'Комплекс, який включає в себе повний нумерологічний розбір, короткий прогноз на рік та діагностику і корекцію через символізм.',
         // Compatibility calculator
         'compat.meta.title': 'Калькулятор сумісності | Валентина Балацька - Психолог',
@@ -365,7 +365,7 @@ const translations = {
         'booking.confirmation': 'Требуется подтверждение',
         'booking.selectTime': 'Выбрать время',
         'booking.consultation2.title': 'Нумерологическая консультация + диагностика и коррекция через символизм.',
-        'booking.consultation2.price': 'Стоимость 6300 грн (150 долл США)',
+        'booking.consultation2.price': 'Стоимость 6800 грн (150 долл США)',
         'booking.consultation2.desc': 'Комплекс, который включает в себя полный нумерологический разбор, краткий прогноз на год и диагностику и коррекцию через символизм.',
         // Compatibility calculator
         'compat.meta.title': 'Калькулятор совместимости | Валентина Балацкая - Психолог',
