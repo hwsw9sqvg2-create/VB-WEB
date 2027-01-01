@@ -2480,9 +2480,12 @@ a.lang-btn.active {
 .app-page-privacy-links,
 .app-page-author-links {
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
+    text-align: center;
     gap: 0.75rem 1.25rem;
     margin-top: 0.5rem;
+    max-width: 100%;
 }
 
 .app-page-privacy-links a,
@@ -2622,5 +2625,13 @@ a.lang-btn.active {
     .app-page-table {
         min-width: 640px;
         font-size: 0.86rem;
+    }
+
+    .app-page-privacy-links,
+    .app-page-author-links {
+        justify-content: center;
+        text-align: center;
+        gap: 0.5rem 0.85rem;
+        max-width: 100%;
     }
 }

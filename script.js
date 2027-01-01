@@ -170,8 +170,8 @@ const translations = {
         'nav.downloadApp': 'Download NUM Calendar',
         'nav.compatibility': 'Compatibility calculator',
         'nav.home': 'Home',
-        'meta.title': 'Valentyna Balatska - Life Coach | CBT | Numerology & Symbolism | Constellations | Coaching',
-        'meta.description': 'Life coach specializing in numerology and symbolism. Uses Cognitive-Behavioral Therapy (CBT) and systemic-phenomenological approach. Private coaching sessions, constellations (individual and group), numerology and symbolism audit. Online via Zoom. Serves clients in English, Ukrainian, and Russian worldwide.',
+        'meta.title': 'Valentyna Balatska - Life Coach | CBT-Based Tools | Numerology & Symbolism | Constellations | Coaching',
+        'meta.description': 'Life coach specializing in numerology and symbolism, using CBT-informed mindset tools and the systemic-phenomenological approach. In English: Numerology & Symbolism Audit in written format only; Private Coaching with an interpreter only. Direct Zoom, audio, and written sessions in Ukrainian and Russian.',
         
         // Hero
         'hero.name': 'VALENTYNA BALATSKA',
@@ -184,7 +184,7 @@ const translations = {
         'about.title': 'About Me',
         'about.greeting': 'Hello!',
         'about.intro': 'My name is Valentyna Balatska. I am a life coach specializing in numerology and symbolism.',
-        'about.approaches': 'I have studied various methodologies, but currently, I focus on two: the <strong>Systemic-Phenomenological approach</strong>, which allows us to go deep and identify the root causes of life\'s challenges, and <strong>Cognitive-Behavioral Therapy (CBT)</strong>, which helps transform ingrained thinking patterns in the here and now.',
+        'about.approaches': 'I have studied various methodologies, but currently, I focus on two: the <strong>Systemic-Phenomenological approach</strong>, which allows us to go deep and identify the root causes of life\'s challenges, and <strong>CBT-informed mindset tools</strong>, which helps transform ingrained thinking patterns in the here and now.',
         'about.tools': 'I use numerology and symbolism as powerful tools for quick insight and finding the right direction for growth.',
         'about.question': 'What do I bring to the table?',
         'about.experience': 'I know from my own experience what it means to:',
@@ -197,7 +197,7 @@ const translations = {
         'about.exp6': 'Come from a dysfunctional family, but create a happy life of your own;',
         'about.exp7': 'Overcome an eating disorder and learn to live without restrictions;',
         'about.exp8': 'Experience loss, yet find the strength to lean on yourself.',
-        'about.roles': 'I am a woman, wife, mother, sister, friend, therapist, and entrepreneur. I continue to grow in all these roles every day.',
+        'about.roles': 'I am a woman, wife, mother, sister, friend, coach, and entrepreneur. I continue to grow in all these roles every day.',
         'about.responsibility': 'My philosophy: I don\'t take 50% responsibility for your results. I take 100% responsibility for my work, and I leave you with 100% responsibility for yours.',
         'about.promise': 'I know that with me, you can walk the path toward your goals without judgment—only sincerity, support, and understanding.',
         
@@ -217,13 +217,13 @@ const translations = {
         // Qualifications
         'qualifications.title': 'Qualifications & Education',
         'qualifications.diploma.title': 'Master\'s Degree in Practical Psychology',
-        'qualifications.diploma.desc': 'Master\'s Degree in Psychology (Practical Psychology), Taras Shevchenko National University of Kyiv, 2022.',
+        'qualifications.diploma.desc': 'Master\'s Degree in Psychology (Practical Psychology), Taras Shevchenko National University of Kyiv (Ukraine), 2022.',
         'qualifications.constellations.title': 'Family Systemic Constellations',
-        'qualifications.constellations.desc': 'Systemic Family Constellations Consultant, Ukrainian Association of Systemic Constellations (UASR), 2024.',
+        'qualifications.constellations.desc': 'Systemic Family Constellations Consultant, Ukrainian Association of Systemic Constellations (UASR, Ukraine), 2024.',
         'qualifications.cbt.title': 'Cognitive Behavioral Therapy',
-        'qualifications.cbt.desc': 'CPD Certificate in Cognitive Behavioral Therapy (anxiety, PTSD, OCD, experiential techniques), 180 hrs / 6 ECTS — UpPro School & University of Central Europe, 2025.',
+        'qualifications.cbt.desc': 'CPD Certificate in CBT Foundations (180 hrs / 6 ECTS, Ukraine / EU) — UpPro School & University of Central Europe, 2025.',
         'qualifications.membership.title': 'Cognitive-Behavioral Therapy (Professional Development)',
-        'qualifications.membership.desc': 'CBT Consultant Specialization ("Basics of Cognitive-Behavioral Therapy"), 180 academic hours (6 ECTS), UpPro School, 2025.',
+        'qualifications.membership.desc': 'CBT Consultant Specialization ("Basics of Cognitive-Behavioral Therapy"), 180 academic hours (6 ECTS, Ukraine), UpPro School, 2025.',
         
         // Testimonials
         'testimonials.title': 'Testimonials',
