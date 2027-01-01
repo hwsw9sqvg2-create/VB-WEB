@@ -2341,3 +2341,286 @@ a.lang-btn.active {
         font-size: 0.86rem;
     }
 }
+
+/* NUM Calendar GEO pages — isolated additions */
+.nav-app-name-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+.app-page-logo-link {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    align-items: inherit;
+    gap: 0.25rem;
+}
+
+.app-page-main {
+    padding-top: 150px;
+}
+
+.app-page-section {
+    padding: 2.25rem 0;
+}
+
+.app-page-section .section-title {
+    margin-bottom: 1.25rem;
+    font-size: 1.7rem;
+}
+
+.app-page-lead,
+.app-page-note,
+.app-page-disclaimer,
+.app-page-author p {
+    color: var(--text-dark);
+    line-height: 1.65;
+    margin: 0 0 1rem;
+}
+
+.app-page-hero-card {
+    background: var(--white);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    padding: 1.75rem 1.5rem;
+    text-align: center;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.app-page-hero-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 18px;
+    display: block;
+    margin: 0 auto 1rem;
+}
+
+.app-page-hero-card h1 {
+    font-size: 1.7rem;
+    line-height: 1.3;
+    color: var(--text-dark);
+    margin: 0 0 0.75rem;
+}
+
+.app-page-hero-subtitle {
+    color: var(--text-light);
+    line-height: 1.6;
+    margin: 0 auto 1.15rem;
+    max-width: 42rem;
+}
+
+.app-page-store-link {
+    display: inline-block;
+    line-height: 0;
+    margin-bottom: 1rem;
+}
+
+.app-page-store-badge {
+    display: block;
+    height: 48px;
+    width: auto;
+    max-width: 180px;
+}
+
+.app-page-facts {
+    color: var(--text-dark);
+    font-size: 0.92rem;
+    line-height: 1.55;
+    margin: 0;
+}
+
+.app-page-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.app-page-grid-modules {
+    grid-template-columns: 1fr 1fr;
+}
+
+.app-page-card {
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    padding: 1.2rem 1.15rem;
+    text-align: left;
+}
+
+.app-page-card h3 {
+    font-size: 1.05rem;
+    color: var(--text-dark);
+    margin: 0 0 0.55rem;
+    line-height: 1.35;
+}
+
+.app-page-card p {
+    color: var(--text-light);
+    line-height: 1.6;
+    margin: 0;
+    font-size: 0.96rem;
+}
+
+.app-page-list,
+.app-page-steps {
+    max-width: 860px;
+    margin: 0 auto;
+    padding-left: 1.25rem;
+    color: var(--text-dark);
+}
+
+.app-page-list li,
+.app-page-steps li {
+    margin: 0 0 0.55rem;
+    line-height: 1.55;
+}
+
+.app-page-privacy-links,
+.app-page-author-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+    margin-top: 0.5rem;
+}
+
+.app-page-privacy-links a,
+.app-page-author-links a,
+.app-page-footer-link {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.app-page-privacy-links a:hover,
+.app-page-author-links a:hover,
+.app-page-footer-link:hover {
+    text-decoration: underline;
+}
+
+.app-page-footer-link {
+    color: rgba(255, 255, 255, 0.92);
+    font-weight: 500;
+    margin: 0 0.45rem;
+}
+
+.app-table-wrap {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    width: 100%;
+    max-width: 100%;
+    background: var(--white);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+}
+
+.app-page-table {
+    width: 100%;
+    min-width: 680px;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+}
+
+.app-page-table th,
+.app-page-table td {
+    padding: 0.8rem 0.85rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid rgba(61, 74, 42, 0.12);
+    line-height: 1.45;
+}
+
+.app-page-table th {
+    background: #F7EDED;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.app-page-table td:first-child,
+.app-page-table th:first-child {
+    font-weight: 600;
+    color: var(--text-dark);
+    min-width: 150px;
+}
+
+.app-page-disclaimer {
+    background: #FFE5E5;
+    border-radius: 16px;
+    padding: 1rem 1.1rem;
+}
+
+.app-page-faq {
+    margin-top: 1.25rem;
+}
+
+@media (max-width: 767px) {
+    .app-page-main {
+        padding-top: 230px;
+    }
+
+    .app-page-grid,
+    .app-page-grid-modules {
+        grid-template-columns: 1fr;
+    }
+
+    .app-page-hero-card h1 {
+        font-size: 1.4rem;
+    }
+
+    .app-page-section .section-title {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 430px) {
+    .app-page-main {
+        padding-top: 240px;
+    }
+
+    .app-page-hero-card,
+    .app-page-card,
+    .app-page-disclaimer {
+        padding: 1rem 0.9rem;
+        border-radius: 14px;
+    }
+
+    .app-page-hero-card h1 {
+        font-size: 1.28rem;
+    }
+
+    .app-page-facts,
+    .app-page-card p,
+    .app-page-lead,
+    .app-page-note,
+    .app-page-disclaimer,
+    .app-page-author p {
+        font-size: 0.94rem;
+    }
+
+    .app-page-store-badge {
+        height: 44px;
+    }
+}
+
+@media (max-width: 390px) {
+    .app-page-main {
+        padding-top: 248px;
+    }
+
+    .app-page-hero-card,
+    .app-page-card,
+    .app-page-disclaimer {
+        padding: 0.9rem 0.75rem;
+    }
+
+    .app-page-hero-icon {
+        width: 72px;
+        height: 72px;
+    }
+
+    .app-page-table {
+        min-width: 640px;
+        font-size: 0.86rem;
+    }
+}

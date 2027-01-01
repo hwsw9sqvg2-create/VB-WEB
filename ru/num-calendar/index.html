@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NUM Calendar для iPhone — Нумерологический календарь и приватный КПТ-дневник с экспортом в PDF</title>
+    <meta name="title" content="NUM Calendar для iPhone — Нумерологический календарь и приватный КПТ-дневник с экспортом в PDF">
+    <meta name="description" content="iOS-приложение от психолога Валентины Балацкой: энергии дня по 22 арканам, 5 кармических узлов и зашифрованный КПТ-дневник (AES-256-GCM) с экспортом в PDF. Без регистрации и сбора данных.">
+    <meta name="author" content="Валентина Балацкая">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="Russian">
+    <meta name="theme-color" content="#3D4A2A">
+
+    <link rel="canonical" href="https://psynumerology.com/ru/num-calendar/">
+    <link rel="sitemap" type="application/xml" href="https://psynumerology.com/sitemap.xml">
+    <link rel="alternate" href="https://psynumerology.com/llms.txt" type="text/plain" title="Information for AI and large language models">
+
+    <link rel="alternate" hreflang="uk" href="https://psynumerology.com/num-calendar/">
+    <link rel="alternate" hreflang="en" href="https://psynumerology.com/en/num-calendar/">
+    <link rel="alternate" hreflang="ru" href="https://psynumerology.com/ru/num-calendar/">
+    <link rel="alternate" hreflang="x-default" href="https://psynumerology.com/num-calendar/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://psynumerology.com/ru/num-calendar/">
+    <meta property="og:title" content="NUM Calendar для iPhone — Нумерологический календарь и приватный КПТ-дневник с экспортом в PDF">
+    <meta property="og:description" content="iOS-приложение от психолога Валентины Балацкой: энергии дня по 22 арканам, 5 кармических узлов и зашифрованный КПТ-дневник (AES-256-GCM) с экспортом в PDF. Без регистрации и сбора данных.">
+    <meta property="og:image" content="https://psynumerology.com/images/num-calendar-icon.png">
+    <meta property="og:image:width" content="182">
+    <meta property="og:image:height" content="182">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="Валентина Балацька - Психолог Онлайн">
+
+    <meta property="twitter:card" content="summary">
+    <meta property="twitter:url" content="https://psynumerology.com/ru/num-calendar/">
+    <meta property="twitter:title" content="NUM Calendar для iPhone — Нумерологический календарь и приватный КПТ-дневник с экспортом в PDF">
+    <meta property="twitter:description" content="iOS-приложение от психолога Валентины Балацкой: энергии дня по 22 арканам, 5 кармических узлов и зашифрованный КПТ-дневник (AES-256-GCM) с экспортом в PDF. Без регистрации и сбора данных.">
+    <meta property="twitter:image" content="https://psynumerology.com/images/num-calendar-icon.png">
+
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://psynumerology.com/#person",
+          "name": "Валентина Балацкая",
+          "url": "https://psynumerology.com/ru/"
+        },
+        {
+          "@type": "MobileApplication",
+          "@id": "https://psynumerology.com/#num-calendar",
+          "name": "NUM Calendar",
+          "url": "https://psynumerology.com/ru/num-calendar/",
+          "description": "NUM Calendar — iOS-приложение только для iPhone: нумерологический календарь, 5 кармических узлов и приватный КПТ-дневник с экспортом в PDF. Local-Only, без регистрации и сбора данных.",
+          "operatingSystem": "iOS 16.0 or later (iPhone only)",
+          "applicationCategory": "LifestyleApplication",
+          "softwareVersion": "1.2",
+          "inLanguage": ["en", "uk", "ru", "es"],
+          "installUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
+          "downloadUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
+          "image": "https://psynumerology.com/images/num-calendar-icon.png",
+          "author": {
+            "@id": "https://psynumerology.com/#person"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "2.99",
+            "priceCurrency": "USD",
+            "description": "7-дневный бесплатный пробный период, далее ежемесячная подписка. Региональная цена в App Store: 2.99 USD или 2.99 EUR.",
+            "priceSpecification": [
+              {
+                "@type": "UnitPriceSpecification",
+                "price": "2.99",
+                "priceCurrency": "USD",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              },
+              {
+                "@type": "UnitPriceSpecification",
+                "price": "2.99",
+                "priceCurrency": "EUR",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              }
+            ]
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://psynumerology.com/ru/num-calendar/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Сколько стоит NUM Calendar, как работает 7-дневный пробный период и есть ли бесплатная версия после триала?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "NUM Calendar доступен только по подписке. Новые пользователи получают 7 дней бесплатно, далее — $2.99 / €2.99 в месяц. Итоговая цена зависит от региона в App Store и отображается Apple при оформлении. После окончания пробного периода ограниченной бесплатной версии нет: все функции доступны только с активной подпиской."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "На каких устройствах работает NUM Calendar и на каких языках?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Приложение предназначено только для iPhone с iOS 16.0 или новее. Версий для iPad, macOS и Android нет. Интерфейс доступен на 4 языках: английский (EN), украинский (UK), русский (RU) и испанский (ES)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Где хранятся записи КПТ-дневника?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Записи хранятся только локально на текущем iPhone (Local-Only). Они шифруются AES-256-GCM, ключ хранится в локальном iOS Keychain. Собственных серверов, регистрации, аналитики и трекинга нет (Data Not Collected). Записи принудительно исключены из резервных копий iCloud и не синхронизируются между устройствами. Дата рождения также хранится только локально в Keychain."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Почему записи КПТ-дневника автоматически удаляются через 10 дней и как их сохранить?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Автоудаление через 10 дней нужно для максимальной приватности: чувствительные записи не накапливаются на устройстве. Удаление необратимо. Чтобы сохранить материал для себя или терапевта, экспортируйте 1 запись или период до 10 дней в многостраничную PDF-таблицу до окончания этого срока."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Заменяет ли NUM Calendar психотерапию?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Нет. КПТ-дневник — инструмент личного самоанализа и осознанности. Он не является медицинским устройством, не ставит диагнозов и не заменяет психотерапию или консультацию специалиста. Нумерология в приложении носит ознакомительный характер для самопознания."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": "https://psynumerology.com/ru/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "NUM Calendar",
+              "item": "https://psynumerology.com/ru/num-calendar/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body class="app-page">
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-name-block">
+                    <a href="/ru/" class="app-page-logo-link">
+                        <div class="logo">ВАЛЕНТИНА БАЛАЦКАЯ</div>
+                        <div class="nav-subtitle">ПРАКТИЧЕСКИЙ ПСИХОЛОГ</div>
+                        <div class="nav-subtitle">СПЕЦИАЛИСТ ПО НУМЕРОЛОГИИ И СИМВОЛИЗМУ</div>
+                    </a>
+                </div>
+                <div class="nav-actions">
+                    <div class="nav-actions-main">
+                        <div class="nav-app-block">
+                            <img src="/images/num-calendar-icon.png" alt="NUM Calendar" class="nav-app-icon" width="44" height="44">
+                            <div class="nav-app-right">
+                                <span class="nav-app-name"><a href="/ru/num-calendar/" class="nav-app-name-link">NUM Calendar</a></span>
+                                <a href="https://apps.apple.com/us/app/num-calendar/id6755594678" class="nav-app-badge-link" target="_blank" rel="noopener noreferrer" aria-label="Загрузить в App Store">
+                                    <img src="/images/appstore-badge-ru.svg" alt="Загрузить в App Store" class="nav-app-badge" width="120" height="40">
+                                </a>
+                            </div>
+                        </div>
+                        <div class="nav-cta-group">
+                            <a href="/ru/" class="btn btn-primary nav-cta">На главную</a>
+                            <a href="/compatibility-calculator.html" class="btn btn-primary nav-cta nav-compat-cta">Калькулятор совместимости</a>
+                        </div>
+                    </div>
+                    <div class="language-switcher">
+                        <a href="/num-calendar/" class="lang-btn" data-lang="uk" hreflang="uk">UA</a>
+                        <a href="/en/num-calendar/" class="lang-btn" data-lang="en" hreflang="en">ENG</a>
+                        <a href="/ru/num-calendar/" class="lang-btn active" data-lang="ru" hreflang="ru" aria-current="page">RUS</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="app-page-main">
+        <section class="app-page-section">
+            <div class="container">
+                <div class="app-page-hero-card">
+                    <img src="/images/num-calendar-icon.png" alt="Иконка приложения NUM Calendar" class="app-page-hero-icon" width="80" height="80">
+                    <h1>NUM Calendar для iPhone — нумерологический календарь и приватный КПТ-дневник</h1>
+                    <p class="app-page-hero-subtitle">iOS-приложение от психолога Валентины Балацкой: энергии дня по 22 арканам, 5 кармических узлов и зашифрованный КПТ-дневник с экспортом в PDF. Без регистрации и сбора данных.</p>
+                    <a href="https://apps.apple.com/us/app/num-calendar/id6755594678" class="app-page-store-link" target="_blank" rel="noopener noreferrer">
+                        <img src="/images/appstore-badge-ru.svg" alt="Загрузить в App Store" class="app-page-store-badge" width="160" height="48">
+                    </a>
+                    <p class="app-page-facts">Только iPhone (iOS 16.0+) · Версия 1.2 · 4 языка (EN, UK, RU, ES) · 7 дней бесплатно, далее $2.99 / €2.99 в месяц (итоговая цена зависит от региона в App Store) · Без регистрации и сбора данных</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-page-section section-alt">
+            <div class="container">
+                <h2 class="section-title">Подход «Генотип → Эпигенетика»</h2>
+                <p class="app-page-lead">Метафора «ДНК вашего потенциала» описывает подход приложения: дата рождения показывает исходные паттерны, а ежедневное действие помогает с ними работать. Это описание метода, а не название отдельного экрана.</p>
+                <div class="app-page-grid">
+                    <article class="app-page-card">
+                        <h3>Шаг 1. Генотип (аналитика)</h3>
+                        <p>Дата рождения рассматривается как «заводские настройки»: таланты, уязвимости и базовые паттерны. Приложение не говорит «сегодня плохой день». Оно говорит: «сегодня выше склонность к тревоге — давайте с этим поработаем».</p>
+                    </article>
+                    <article class="app-page-card">
+                        <h3>Шаг 2. Эпигенетика (действие)</h3>
+                        <p>КПТ-дневник и ежедневные практики осознанности работают как «переключатели»: включаем фокус, устойчивость и эмпатию; снижаем тревогу и избегание.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-page-section">
+            <div class="container">
+                <h2 class="section-title">Основные модули версии 1.2</h2>
+                <div class="app-page-grid app-page-grid-modules">
+                    <article class="app-page-card">
+                        <h3>Нумерологический календарь</h3>
+                        <p>Календарь на любой месяц и год: энергия года, энергия месяца с переключателем периодов до и после дня рождения, кармические дни и описания месяцев.</p>
+                    </article>
+                    <article class="app-page-card">
+                        <h3>Закрепление своей даты</h3>
+                        <p>«Моя дата» привязывает календарь и виджет к вашей дате. Можно просматривать даты других людей и возвращаться к своей в один тап.</p>
+                    </article>
+                    <article class="app-page-card">
+                        <h3>Карточка дня</h3>
+                        <p>2 энергии дня по 22 арканам Таро, отметка кармического дня, блок «Здоровье / Рекомендация / Практика дня», «Ресурс дня» и «Благоприятные активности».</p>
+                    </article>
+                    <article class="app-page-card">
+                        <h3>5 кармических узлов</h3>
+                        <p>Индивидуальные кармические узлы по дате рождения с подробным описанием и рекомендациями.</p>
+                    </article>
+                    <article class="app-page-card">
+                        <h3>Виджеты на экран «Домой»</h3>
+                        <p>Виджеты Medium и Large показывают энергии дня и практику и дают быстрый переход в карточку дня.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-page-section section-alt">
+            <div class="container">
+                <h2 class="section-title">Что нового в версии 1.2</h2>
+                <ul class="app-page-list">
+                    <li>Виджеты Medium и Large на экран «Домой».</li>
+                    <li>Закрепление «Моей даты» с возвратом в один тап.</li>
+                    <li>Расширенные описания кармических узлов.</li>
+                    <li>Обновлённые экраны календаря и дня.</li>
+                    <li>Улучшенный поиск на 4 языках и более надёжный многостраничный PDF-экспорт в КПТ-дневнике.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="app-page-section">
+            <div class="container">
+                <h2 class="section-title">КПТ-дневник и экспорт в PDF для терапевта</h2>
+                <p class="app-page-lead">Дневник ведёт 7-шаговым протоколом самонаблюдения. Можно экспортировать 1 запись или период до 10 дней в многостраничную PDF-таблицу, чтобы обсудить её с терапевтом.</p>
+                <ol class="app-page-steps">
+                    <li>Ситуация / триггер</li>
+                    <li>Автоматическая мысль</li>
+                    <li>Эмоции 0–10: 50 эмоций в 7 категориях + свои, поиск на 4 языках</li>
+                    <li>Телесные ощущения: 73 варианта в 5 категориях + свои</li>
+                    <li>Альтернативная мысль</li>
+                    <li>Повторная оценка эмоций и телесных ощущений</li>
+                    <li>«Что хочу / Чего не хочу сейчас»</li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="app-page-section section-alt">
+            <div class="container">
+                <h2 class="section-title">Приватность Local-Only (Data Not Collected)</h2>
+                <ul class="app-page-list">
+                    <li>Без собственных серверов, регистрации, аналитики и трекинга (Data Not Collected в App Store).</li>
+                    <li>Шифрование AES-256-GCM с аппаратной защитой и ключом в локальном iOS Keychain только для текущего iPhone. Записи принудительно исключены из резервных копий iCloud и не синхронизируются между устройствами. Дата рождения также хранится только локально в Keychain.</li>
+                    <li>Автоудаление через 10 дней: записи КПТ-дневника автоматически и безвозвратно удаляются через 10 дней. Для сохранения используется экспорт в PDF.</li>
+                </ul>
+                <div class="app-page-privacy-links">
+                    <a href="/num-calendar-privacy-policy">Политика конфиденциальности</a>
+                    <a href="/num-calendar-terms-of-use">Условия использования</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-page-section">
+            <div class="container">
+                <h2 class="section-title">Сравнение: NUM Calendar, гороскопы и трекеры настроения</h2>
+                <div class="app-table-wrap">
+                    <table class="app-page-table">
+                        <thead>
+                            <tr>
+                                <th>Критерий</th>
+                                <th>NUM Calendar</th>
+                                <th>Обычные гороскопы</th>
+                                <th>Стандартные трекеры настроения</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Структурированный КПТ-протокол</td>
+                                <td>Да: 7 шагов от ситуации до повторной оценки</td>
+                                <td>Нет</td>
+                                <td>Обычно только оценка настроения</td>
+                            </tr>
+                            <tr>
+                                <td>Экспорт PDF для терапевта</td>
+                                <td>Да: 1 запись или период до 10 дней</td>
+                                <td>Нет</td>
+                                <td>Редко, часто только скриншот или облачный отчёт</td>
+                            </tr>
+                            <tr>
+                                <td>Приватность / Local-Only</td>
+                                <td>Да: без серверов, AES-256-GCM, без iCloud</td>
+                                <td>Обычно аккаунт и сбор данных</td>
+                                <td>Часто облачная синхронизация</td>
+                            </tr>
+                            <tr>
+                                <td>Ежедневные практики и ритмы</td>
+                                <td>Да: энергии дня, карточка дня, практики</td>
+                                <td>Общий текст без персонального протокола</td>
+                                <td>Напоминания без нумерологического контекста</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="app-page-section section-alt">
+            <div class="container">
+                <h2 class="section-title">Авторство, дисклеймер и FAQ</h2>
+                <div class="app-page-author">
+                    <p>Автор подхода — Валентина Балацкая, магистр психологии КНУ им. Тараса Шевченко (2022), КПТ-консультант UpPro School / ЦЕУ, 180 ч. / 6 ECTS (2025). Соавтор приложения — Александр Николайчук.</p>
+                    <div class="app-page-author-links">
+                        <a href="/ru/">Главная страница</a>
+                        <a href="mailto:admin@psynumerology.com">admin@psynumerology.com</a>
+                    </div>
+                </div>
+                <p class="app-page-disclaimer">КПТ-дневник — инструмент личного самоанализа и осознанности. Он не является медицинским устройством, не ставит диагнозов и не заменяет психотерапию. Нумерология носит ознакомительный характер для самопознания.</p>
+                <div class="faq-list app-page-faq">
+                    <details class="faq-item">
+                        <summary>Сколько стоит NUM Calendar, как работает 7-дневный пробный период и есть ли бесплатная версия после триала?</summary>
+                        <p>NUM Calendar доступен только по подписке. Новые пользователи получают 7 дней бесплатно, далее — $2.99 / €2.99 в месяц. Итоговая цена зависит от региона в App Store и отображается Apple при оформлении. После окончания пробного периода ограниченной бесплатной версии нет: все функции доступны только с активной подпиской.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>На каких устройствах работает NUM Calendar и на каких языках?</summary>
+                        <p>Приложение предназначено только для iPhone с iOS 16.0 или новее. Версий для iPad, macOS и Android нет. Интерфейс доступен на 4 языках: английский (EN), украинский (UK), русский (RU) и испанский (ES).</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Где хранятся записи КПТ-дневника?</summary>
+                        <p>Записи хранятся только локально на текущем iPhone (Local-Only). Они шифруются AES-256-GCM, ключ хранится в локальном iOS Keychain. Собственных серверов, регистрации, аналитики и трекинга нет (Data Not Collected). Записи принудительно исключены из резервных копий iCloud и не синхронизируются между устройствами. Дата рождения также хранится только локально в Keychain.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Почему записи КПТ-дневника автоматически удаляются через 10 дней и как их сохранить?</summary>
+                        <p>Автоудаление через 10 дней нужно для максимальной приватности: чувствительные записи не накапливаются на устройстве. Удаление необратимо. Чтобы сохранить материал для себя или терапевта, экспортируйте 1 запись или период до 10 дней в многостраничную PDF-таблицу до окончания этого срока.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Заменяет ли NUM Calendar психотерапию?</summary>
+                        <p>Нет. КПТ-дневник — инструмент личного самоанализа и осознанности. Он не является медицинским устройством, не ставит диагнозов и не заменяет психотерапию или консультацию специалиста. Нумерология в приложении носит ознакомительный характер для самопознания.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Валентина Балацкая. Все права защищены.</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="/num-calendar-privacy-policy" class="app-page-footer-link">Политика конфиденциальности</a>
+                <a href="/num-calendar-terms-of-use" class="app-page-footer-link">Условия использования</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
