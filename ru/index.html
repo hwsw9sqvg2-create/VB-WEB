@@ -101,31 +101,37 @@
           ],
           "alumniOf": {
             "@type": "EducationalOrganization",
-            "name": "Институт последипломного образования им. Тараса Шевченко"
+            "name": "Киевский национальный университет имени Тараса Шевченко"
           },
           "hasCredential": [
             {
               "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "Дипломированный психолог",
+              "name": "Магистр психологии (2022)",
+              "credentialCategory": "Магистр психологии",
+              "dateCreated": "2022",
               "recognizedBy": {
-                "@type": "Organization",
-                "name": "Институт последипломного образования им. Тараса Шевченко"
+                "@type": "EducationalOrganization",
+                "name": "Киевский национальный университет имени Тараса Шевченко"
               }
             },
             {
               "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "Сертификат системно-феноменологического подхода",
+              "name": "Консультант по системным семейным расстановкам (2024)",
+              "credentialCategory": "Консультант по системным семейным расстановкам",
+              "dateCreated": "2024",
               "recognizedBy": {
                 "@type": "Organization",
-                "name": "UpPro School"
+                "name": "Украинская Ассоциация Системных Расстановок (УАСР)"
               }
             },
             {
               "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "Когнитивно-поведенческая терапия (КПТ)",
+              "name": "КПТ-Консультант, 180 академических часов / 6 ECTS (2025)",
+              "credentialCategory": "КПТ-Консультант",
+              "dateCreated": "2025",
               "recognizedBy": {
                 "@type": "Organization",
-                "name": "UpPro School"
+                "name": "UpPro School и Центрально-Европейский университет"
               }
             }
           ],
@@ -166,7 +172,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Индивидуальная психологическая консультация",
-                  "description": "Индивидуальная психологическая консультация, 60 минут, онлайн через Zoom.",
+                  "description": "Индивидуальная психологическая консультация, 60 минут. Онлайн через Zoom, аудио или письменно на русском и украинском. На английском индивидуальная сессия возможна только с участием переводчика.",
                   "url": "https://psynumerology.com/booking-private-session.html",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -177,8 +183,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -201,7 +206,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Индивидуальная семейная системная расстановка",
-                  "description": "Индивидуальная семейная системная расстановка онлайн.",
+                  "description": "Индивидуальная семейная системная расстановка онлайн. На русском и украинском; на английском — только с участием переводчика.",
                   "url": "https://psynumerology.com/ru/",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -212,8 +217,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -236,7 +240,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Групповая семейная системная расстановка",
-                  "description": "Групповая семейная системная расстановка онлайн.",
+                  "description": "Групповая семейная системная расстановка онлайн. На русском и украинском; на английском — только с участием переводчика.",
                   "url": "https://psynumerology.com/ru/",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -247,8 +251,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -271,7 +274,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Заместитель",
-                  "description": "Участие заместителем в семейной системной расстановке онлайн.",
+                  "description": "Участие заместителем в семейной системной расстановке онлайн. На русском и украинском; на английском — только с участием переводчика.",
                   "url": "https://psynumerology.com/ru/",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -282,8 +285,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -306,7 +308,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Нумерологическая консультация + диагностика и коррекция через символизм",
-                  "description": "Нумерологическая консультация + диагностика и коррекция через символизм, 60 минут.",
+                  "description": "Нумерологическая консультация + диагностика и коррекция через символизм, 60 минут. На русском и украинском — Zoom, аудио или письменно; на английском формат только письменный.",
                   "url": "https://psynumerology.com/booking-numerology.html",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -353,8 +355,8 @@
           "@type": "MobileApplication",
           "@id": "https://psynumerology.com/#num-calendar",
           "name": "NUM Calendar",
-          "description": "Энергия дня, практики осознанности и структурированный КПТ-дневник с экспортом в PDF.",
-          "operatingSystem": "iOS 16.0 or later",
+          "description": "NUM Calendar — приложение только для iPhone с локальным хранением без серверов и шифрованием AES-256. Энергия дня, 5 кармических узлов, виджеты и 7-шаговый КПТ-дневник с экспортом в PDF.",
+          "operatingSystem": "iOS 16.0 or later (iPhone only)",
           "applicationCategory": "LifestyleApplication",
           "installUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
           "downloadUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
@@ -364,9 +366,31 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "2.99",
-            "priceCurrency": "USD"
-          }
+            "description": "7-дневный бесплатный пробный период, далее ежемесячная подписка. Региональная цена в App Store: 2.99 USD или 2.99 EUR.",
+            "priceSpecification": [
+              {
+                "@type": "UnitPriceSpecification",
+                "price": "2.99",
+                "priceCurrency": "USD",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              },
+              {
+                "@type": "UnitPriceSpecification",
+                "price": "2.99",
+                "priceCurrency": "EUR",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              }
+            ]
+          },
+          "softwareVersion": "1.2",
+          "inLanguage": [
+            "en",
+            "uk",
+            "ru",
+            "es"
+          ]
         },
         {
           "@type": "WebApplication",
@@ -392,18 +416,26 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Как записаться на консультацию к психологу онлайн?",
+              "name": "Как записаться на консультацию и в каком формате они проходят?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Вы можете записаться на консультацию, связавшись со мной по телефону +380 96 815 8442 или по электронной почте valentina@psynumerology.com. Консультации проводятся онлайн через ZOOM."
+                "text": "Записаться можно через кнопку «Записаться на консультацию» на сайте (онлайн-календарь), по телефону +380 96 815 8442 или на почту valentina@psynumerology.com. На русском и украинском языках консультации проходят онлайн через Zoom, в аудиоформате или письменно. На английском языке доступен письменный нумерологический разбор; индивидуальная консультация на английском возможна только с участием переводчика."
               }
             },
             {
               "@type": "Question",
-              "name": "Какие услуги предоставляет психолог онлайн?",
+              "name": "Какие услуги вы оказываете и сколько они стоят?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Я предоставляю индивидуальные психологические консультации, семейные системные расстановки, нумерологические консультации с диагностикой и коррекцией через символизм. Все консультации проводятся онлайн через ZOOM."
+                "text": "Индивидуальная психологическая консультация (60 мин) — $50; семейные системные расстановки: индивидуальная — $100, групповая — $75, участие заместителем — $15; комплексная нумерологическая консультация с диагностикой и коррекцией через символизм (60 мин) — $150."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Можно ли работать только в подходе КПТ без нумерологии?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да. Психологическое консультирование (КПТ и системные расстановки) и нумерологический разбор — это отдельные направления. Вы сами выбираете формат: исключительно доказательную КПТ-работу, системную расстановку или нумерологическую диагностику."
               }
             },
             {
@@ -411,7 +443,7 @@
               "name": "Что такое когнитивно-поведенческая терапия (КПТ)?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Когнитивно-поведенческая терапия (КПТ) — это метод психотерапии, который помогает менять укоренившееся мышление и поведение. Я использую КПТ в своей работе, чтобы помогать клиентам здесь и сейчас."
+                "text": "КПТ — это доказательный структурированный метод психологической работы, который помогает выявлять и менять устойчивые мыслительные и поведенческие паттерны, поддерживающие тревогу, выгорание и самокритику."
               }
             },
             {
@@ -419,15 +451,15 @@
               "name": "Что такое семейные системные расстановки?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Семейные системные расстановки — это метод системно-феноменологического подхода, который позволяет пойти в глубину и увидеть первопричины жизненных проблем. Я провожу индивидуальные и групповые расстановки онлайн."
+                "text": "Это метод системно-феноменологического подхода, позволяющий увидеть глубинные семейные и системные связи, которые влияют на отношения, самореализацию и повторяющиеся жизненные сценарии. Расстановки проходят онлайн в индивидуальном и групповом формате."
               }
             },
             {
               "@type": "Question",
-              "name": "Что включает нумерологическая консультация?",
+              "name": "Что входит в нумерологическую консультацию?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Нумерологическая консультация включает полный нумерологический разбор, краткий прогноз на год и диагностику и коррекцию через символизм. Это комплексная услуга, которая помогает понять ваши сильные стороны и векторы развития."
+                "text": "Консультация включает полный нумерологический разбор по дате рождения, краткий прогноз ключевых векторов на год, а также диагностику и подбор индивидуальных инструментов коррекции через символизм."
               }
             }
           ]
@@ -512,7 +544,7 @@
                 <div class="service-card">
                     <h3 data-i18n="services.consultation.title">Индивидуальная психологическая консультация</h3>
                     <p class="service-price" data-i18n="services.consultation.price">50 долл США / один час</p>
-                    <p data-i18n="services.consultation.desc">онлайн консультация через ZOOM</p>
+                    <p data-i18n="services.consultation.desc">Онлайн через Zoom, аудио или письменно (RU/UA). На английском — только с участием переводчика.</p>
                 </div>
                 <div class="service-card">
                     <h3 data-i18n="services.webinar.title">Расстановки</h3>
@@ -523,7 +555,7 @@
                 <div class="service-card">
                     <h3 data-i18n="services.training.title">Нумерологическая консультация + диагностика и коррекция через символизм</h3>
                     <p class="service-price" data-i18n="services.training.price">150 долл США</p>
-                    <p data-i18n="services.training.desc">Комплекс, который включает в себя полный нумерологический разбор, краткий прогноз на год и диагностику и коррекцию через символизм.</p>
+                    <p data-i18n="services.training.desc">Комплекс: полный нумерологический разбор, краткий прогноз на год, диагностика и коррекция через символизм. RU/UA — Zoom, аудио или письменно; EN — только письменно.</p>
                 </div>
             </div>
         </div>
@@ -542,38 +574,53 @@
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.diploma.title">Дипломированный психолог</h3>
+                        <p class="qual-caption" data-i18n="qualifications.diploma.desc">Магистр психологии (программа «Практическая психология»), Киевский национальный университет имени Тараса Шевченко, 2022.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy VB TSh web.jpg" alt="Диплом магістра практичного психолога - Валентина Балацька, дипломований психолог Україна" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy VB TSh web.jpg" alt="Диплом магистра психологии Валентины Балацкой, КНУ им. Тараса Шевченко, 2022" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.constellations.title">Семейные системные расстановки</h3>
+                        <p class="qual-caption" data-i18n="qualifications.constellations.desc">Консультант по системной феноменологии и семейным системным расстановкам, Украинская Ассоциация Системных Расстановок (УАСР), 2024.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy VB constellations web.jpg" alt="Сертифікат системно-феноменологічного підходу - сімейні системні розстановки, розстановки Берта Хелінгера" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy VB constellations web.jpg" alt="Сертификат консультанта по семейным системным расстановкам УАСР, 2024" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.cbt.title">Когнитивно-поведенческая терапия</h3>
+                        <p class="qual-caption" data-i18n="qualifications.cbt.desc">Свидетельство о повышении квалификации по КПТ (тревога, ПТСР, ОКР, расстройства поведения, нейронетипичные клиенты), 180 ч. / 6 ECTS — UpPro School и Центрально-Европейский университет, 2025.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy CBT development web.jpg" alt="Сертифікат когнітивно-поведінкової терапії КПТ - психолог, КПТ терапевт, cognitive behavioral therapy" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy CBT development web.jpg" alt="Свидетельство о повышении квалификации по КПТ (180 ч., 6 ECTS), UpPro School и ЦЕУ, 2025" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.membership.title">Когнитивно-поведенческая терапия (повышение квалификации)</h3>
+                        <p class="qual-caption" data-i18n="qualifications.membership.desc">Специализация «КПТ-Консультант» («Основы когнитивно-поведенческой терапии»), 180 академических часов (6 ECTS), UpPro School, 2025.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy VB CBT web.jpg" alt="Сертифікат КПТ підвищення кваліфікації - когнітивно-поведінкова терапія, професійний психолог" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy VB CBT web.jpg" alt="Сертификат «КПТ-Консультант» (180 часов, 6 ECTS), UpPro School, 2025" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ethics-card">
+                <h3 class="ethics-title" data-i18n="ethics.title">Подход и профессиональная этика</h3>
+                <ul class="ethics-list">
+                <li data-i18n="ethics.item1">Чёткое разделение методов. Когнитивно-поведенческая терапия (КПТ) и системно-феноменологический подход — это психологическая работа с мышлением, тревогой, эмоциями и семейными сценариями. Нумерология и символизм используются исключительно как инструменты саморефлексии, диагностики паттернов и поиска векторов развития — не как медицинская диагностика или предсказание судьбы. Вы сами выбираете формат работы.</li>
+                <li data-i18n="ethics.item2">Конфиденциальность и безопасное пространство. Всё, что обсуждается на сессиях, остаётся строго конфиденциальным. Работа строится без осуждения, с уважением к вашим границам и разделённой ответственностью за процесс.</li>
+                <li data-i18n="ethics.item3">Границы компетенции. Психологическое консультирование не заменяет медицинскую или психиатрическую помощь. При необходимости медикаментозного лечения или в острых кризисных состояниях рекомендуется обращение к врачу-психиатру или в службы экстренной поддержки.</li>
+                </ul>
             </div>
         </div>
     </section>
+
 
     <!-- Testimonials Section -->
     <section id="testimonials" class="section section-alt">
@@ -615,6 +662,65 @@
                         <img src="/images/IMG_7923.jpg" alt="Відгук клієнта" class="testimonial-image" loading="lazy">
                     </div>
                 </div>
+            </div>
+            <div class="testimonials-text-grid">
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card1.tag">Индивидуальная терапия · Тревога и панические атаки</div>
+                    <blockquote data-i18n="testimonials.card1.text">«Год еженедельных встреч стал годом глубоких перемен. Я пришла после панической атаки — с начала нашей работы панические атаки больше не повторялись. Ушли эмоциональные качели, появился внутренний наблюдатель, восстановился глубокий сон, а перфекционизм и страхи перестали управлять моей жизнью.»</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card2.tag">Семейные системные расстановки</div>
+                    <blockquote data-i18n="testimonials.card2.text">«Была на расстановках дважды — один раз со своим запросом и второй раз как заместитель. Оба раза попали прямо в точку. Очень благодарна Валентине за то, как бережно она находит болевые точки и помогает выявить первопричину проблемы.»</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card3.tag">Отзыв коллеги · Системные расстановки</div>
+                    <blockquote data-i18n="testimonials.card3.text">«С первых минут чувствуется тёплое, спокойное и сильное присутствие. Валентина создаёт безопасное пространство, не давит, не навешивает ярлыков и не подменяет чувства клиента. Её интервенции мягкие, но точные — даже сложные темы становятся посильными.»</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card4.tag">Нумерология и символизм</div>
+                    <blockquote data-i18n="testimonials.card4.text">«Я выиграла время, взяв консультацию. Теперь понимаю, куда действительно стоит двигаться ради своего результата, и не нужно снова наступать на те же грабли. В голове больше нет каши, всё разложено по полочкам — словно получила разрешение жить свою жизнь.»</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card5.tag">Нумерологическая карта и коррекция</div>
+                    <blockquote data-i18n="testimonials.card5.text">«Спасибо за содержательную консультацию — удивило, насколько точно вы отметили все нюансы. Как и прогнозировалось, в июле пришло приятное предложение о сотрудничестве по работе, а практики после сессии заметно отразились даже на отношениях с людьми.»</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card6.tag">Личные границы и финансовый рост</div>
+                    <blockquote data-i18n="testimonials.card6.text">«За год нашей работы я посмотрела под новым углом на свою жизнь, изменила ключевые сферы и приумножила свой доход в три раза. Вы научили меня поднимать внутреннюю норму и уверенно её фиксировать.»</blockquote>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="faq.title">Частые вопросы</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary data-i18n="faq.q1">Как записаться на консультацию и в каком формате они проходят?</summary>
+                    <p data-i18n="faq.a1">Записаться можно через кнопку «Записаться на консультацию» на сайте (онлайн-календарь), по телефону +380 96 815 8442 или на почту valentina@psynumerology.com. На русском и украинском языках консультации проходят онлайн через Zoom, в аудиоформате или письменно. На английском языке доступен письменный нумерологический разбор; индивидуальная консультация на английском возможна только с участием переводчика.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q2">Какие услуги вы оказываете и сколько они стоят?</summary>
+                    <p data-i18n="faq.a2">Индивидуальная психологическая консультация (60 мин) — $50; семейные системные расстановки: индивидуальная — $100, групповая — $75, участие заместителем — $15; комплексная нумерологическая консультация с диагностикой и коррекцией через символизм (60 мин) — $150.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q3">Можно ли работать только в подходе КПТ без нумерологии?</summary>
+                    <p data-i18n="faq.a3">Да. Психологическое консультирование (КПТ и системные расстановки) и нумерологический разбор — это отдельные направления. Вы сами выбираете формат: исключительно доказательную КПТ-работу, системную расстановку или нумерологическую диагностику.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q4">Что такое когнитивно-поведенческая терапия (КПТ)?</summary>
+                    <p data-i18n="faq.a4">КПТ — это доказательный структурированный метод психологической работы, который помогает выявлять и менять устойчивые мыслительные и поведенческие паттерны, поддерживающие тревогу, выгорание и самокритику.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q5">Что такое семейные системные расстановки?</summary>
+                    <p data-i18n="faq.a5">Это метод системно-феноменологического подхода, позволяющий увидеть глубинные семейные и системные связи, которые влияют на отношения, самореализацию и повторяющиеся жизненные сценарии. Расстановки проходят онлайн в индивидуальном и групповом формате.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q6">Что входит в нумерологическую консультацию?</summary>
+                    <p data-i18n="faq.a6">Консультация включает полный нумерологический разбор по дате рождения, краткий прогноз ключевых векторов на год, а также диагностику и подбор индивидуальных инструментов коррекции через символизм.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -674,7 +780,7 @@
                 <div class="booking-option-card">
                     <h3 data-i18n="booking.consultation1.title">Индивидуальная психологическая консультация.</h3>
                     <p class="booking-price" data-i18n="booking.consultation1.price">Стоимость 2000 грн (50 долл США).</p>
-                    <p class="booking-description" data-i18n="booking.consultation1.desc">онлайн консультация через ZOOM</p>
+                    <p class="booking-description" data-i18n="booking.consultation1.desc">Онлайн через Zoom, аудио или письменно (RU/UA). На английском — только с участием переводчика.</p>
                     <div class="booking-badges">
                         <span class="booking-badge">🕐 <span data-i18n="booking.duration">60m</span></span>
                         <span class="booking-badge">📄 <span data-i18n="booking.confirmation">Требуется подтверждение</span></span>
@@ -684,7 +790,7 @@
                 <div class="booking-option-card">
                     <h3 data-i18n="booking.consultation2.title">Нумерологическая консультация + диагностика и коррекция через символизм.</h3>
                     <p class="booking-price" data-i18n="booking.consultation2.price">Стоимость 6800 грн (150 долл США)</p>
-                    <p class="booking-description" data-i18n="booking.consultation2.desc">Комплекс, который включает в себя полный нумерологический разбор, краткий прогноз на год и диагностику и коррекцию через символизм.</p>
+                    <p class="booking-description" data-i18n="booking.consultation2.desc">Комплекс: полный нумерологический разбор, краткий прогноз на год, диагностика и коррекция через символизм. RU/UA — Zoom, аудио или письменно; EN — только письменно.</p>
                     <div class="booking-badges">
                         <span class="booking-badge">🕐 <span data-i18n="booking.duration">60m</span></span>
                         <span class="booking-badge">📄 <span data-i18n="booking.confirmation">Требуется подтверждение</span></span>

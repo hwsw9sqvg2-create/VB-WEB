@@ -2150,3 +2150,194 @@ a.lang-btn.active {
         width: 100%;
     }
 }
+
+/* E-E-A-T: diploma captions, ethics, text testimonials, FAQ */
+.qual-caption {
+    color: var(--text-light);
+    font-size: 0.95rem;
+    line-height: 1.55;
+    margin: 0.4rem auto 0;
+    max-width: 100%;
+    text-align: center;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+}
+
+.ethics-card {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    border-radius: 16px;
+    padding: 1.75rem 1.5rem;
+    margin: 2rem 0 2.5rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.ethics-title {
+    color: var(--primary-color);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 1rem;
+    text-align: center;
+    line-height: 1.35;
+}
+
+.ethics-list {
+    list-style: none;
+    display: grid;
+    gap: 0.9rem;
+    margin: 0;
+    padding: 0;
+}
+
+.ethics-list li {
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 0.98rem;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+}
+
+.testimonials-text-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 2.5rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.testimonial-text-card {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    border-radius: 16px;
+    padding: 1.35rem 1.25rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.testimonial-tag {
+    display: inline-block;
+    color: var(--primary-color);
+    background: var(--secondary-color);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 0.75rem;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.testimonial-text-card blockquote {
+    margin: 0;
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 0.98rem;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+}
+
+.faq-list {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 860px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.faq-item {
+    background: var(--white);
+    box-shadow: var(--shadow);
+    border-radius: 12px;
+    padding: 0.95rem 1.15rem;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--text-dark);
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+}
+
+.faq-item summary::-webkit-details-marker {
+    color: var(--primary-dark);
+}
+
+.faq-item[open] summary {
+    color: var(--primary-color);
+}
+
+.faq-item p {
+    margin: 0.75rem 0 0;
+    color: var(--text-light);
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+}
+
+@media (max-width: 767px) {
+    .testimonials-text-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        margin-top: 2rem;
+    }
+
+    .ethics-card {
+        padding: 1.2rem 1rem;
+        margin: 1.5rem 0 2rem;
+    }
+
+    .ethics-title {
+        font-size: 1.1rem;
+    }
+
+    .faq-item {
+        padding: 0.85rem 0.95rem;
+    }
+
+    .qual-caption {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 430px) {
+    .ethics-card,
+    .faq-item,
+    .testimonial-text-card {
+        padding: 1rem 0.85rem;
+        border-radius: 12px;
+    }
+
+    .ethics-list li,
+    .testimonial-text-card blockquote,
+    .faq-item p {
+        font-size: 0.94rem;
+    }
+
+    .testimonial-tag {
+        font-size: 0.75rem;
+    }
+}
+
+@media (max-width: 390px) {
+    .ethics-card,
+    .faq-item,
+    .testimonial-text-card {
+        padding: 0.9rem 0.75rem;
+    }
+
+    .qual-caption {
+        font-size: 0.86rem;
+    }
+}

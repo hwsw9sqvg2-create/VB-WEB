@@ -101,31 +101,37 @@
           ],
           "alumniOf": {
             "@type": "EducationalOrganization",
-            "name": "Taras Shevchenko Institute of Postgraduate Education"
+            "name": "Taras Shevchenko National University of Kyiv"
           },
           "hasCredential": [
             {
               "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "Master's Degree in Practical Psychology",
+              "name": "Master's Degree in Psychology, 2022",
+              "credentialCategory": "Master's Degree in Psychology",
+              "dateCreated": "2022",
               "recognizedBy": {
-                "@type": "Organization",
-                "name": "Taras Shevchenko Institute of Postgraduate Education"
+                "@type": "EducationalOrganization",
+                "name": "Taras Shevchenko National University of Kyiv"
               }
             },
             {
               "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "Certificate in the Systemic-Phenomenological Approach",
+              "name": "Systemic Family Constellations Consultant, 2024",
+              "credentialCategory": "Systemic Family Constellations Consultant",
+              "dateCreated": "2024",
               "recognizedBy": {
                 "@type": "Organization",
-                "name": "UpPro School"
+                "name": "Ukrainian Association of Systemic Constellations (UASR)"
               }
             },
             {
               "@type": "EducationalOccupationalCredential",
-              "credentialCategory": "Cognitive Behavioral Therapy (CBT)",
+              "name": "CBT Consultant, 180 academic hours / 6 ECTS (2025)",
+              "credentialCategory": "CBT Consultant",
+              "dateCreated": "2025",
               "recognizedBy": {
                 "@type": "Organization",
-                "name": "UpPro School"
+                "name": "UpPro School and University of Central Europe"
               }
             }
           ],
@@ -166,7 +172,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Private Coaching Session",
-                  "description": "Private coaching session, 60 minutes, online via Zoom.",
+                  "description": "Private coaching session, 60 minutes. In English, available online via Zoom with an interpreter only. Direct Zoom, audio, or written sessions are available in Ukrainian and Russian.",
                   "url": "https://psynumerology.com/booking-private-session.html",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -177,8 +183,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -201,7 +206,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Individual Constellation",
-                  "description": "Individual family systemic constellation online.",
+                  "description": "Individual family systemic constellation online. Available in Ukrainian and Russian; English sessions only with an interpreter.",
                   "url": "https://psynumerology.com/en/",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -212,8 +217,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -236,7 +240,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Group Constellation",
-                  "description": "Group family systemic constellation online.",
+                  "description": "Group family systemic constellation online. Available in Ukrainian and Russian; English sessions only with an interpreter.",
                   "url": "https://psynumerology.com/en/",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -247,8 +251,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -271,7 +274,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Representative",
-                  "description": "Participation as a representative in a family systemic constellation online.",
+                  "description": "Participation as a representative in a family systemic constellation online. Available in Ukrainian and Russian; English sessions only with an interpreter.",
                   "url": "https://psynumerology.com/en/",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -282,8 +285,7 @@
                     "serviceUrl": "https://zoom.us",
                     "availableLanguage": [
                       "Ukrainian",
-                      "Russian",
-                      "English"
+                      "Russian"
                     ]
                   }
                 },
@@ -306,7 +308,7 @@
                 "itemOffered": {
                   "@type": "Service",
                   "name": "Numerology & Symbolism Audit and Realignment",
-                  "description": "Numerology and symbolism audit and realignment, 60 minutes.",
+                  "description": "Numerology and symbolism audit and realignment. In Ukrainian and Russian: Zoom, audio, or written. In English: written format only.",
                   "url": "https://psynumerology.com/booking-numerology.html",
                   "provider": {
                     "@id": "https://psynumerology.com/#person"
@@ -353,8 +355,8 @@
           "@type": "MobileApplication",
           "@id": "https://psynumerology.com/#num-calendar",
           "name": "NUM Calendar",
-          "description": "Daily energy, mindfulness practices, and a structured CBT journal with PDF export.",
-          "operatingSystem": "iOS 16.0 or later",
+          "description": "NUM Calendar is an iPhone-only app with local-only storage and no servers, plus AES-256 encryption. Daily energy, 5 karmic nodes, widgets, and a 7-step CBT journal with PDF export.",
+          "operatingSystem": "iOS 16.0 or later (iPhone only)",
           "applicationCategory": "LifestyleApplication",
           "installUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
           "downloadUrl": "https://apps.apple.com/us/app/num-calendar/id6755594678",
@@ -364,9 +366,31 @@
           },
           "offers": {
             "@type": "Offer",
-            "price": "2.99",
-            "priceCurrency": "USD"
-          }
+            "description": "7-day free trial, then a monthly subscription. Regional App Store price: 2.99 USD or 2.99 EUR.",
+            "priceSpecification": [
+              {
+                "@type": "UnitPriceSpecification",
+                "price": "2.99",
+                "priceCurrency": "USD",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              },
+              {
+                "@type": "UnitPriceSpecification",
+                "price": "2.99",
+                "priceCurrency": "EUR",
+                "billingDuration": 1,
+                "unitCode": "MON"
+              }
+            ]
+          },
+          "softwareVersion": "1.2",
+          "inLanguage": [
+            "en",
+            "uk",
+            "ru",
+            "es"
+          ]
         },
         {
           "@type": "WebApplication",
@@ -392,42 +416,50 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "How can I book a coaching session online?",
+              "name": "How do I book a session and what formats are available?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You can book a coaching session by contacting me at +380 96 815 8442 or by email at valentina@psynumerology.com. Sessions are held online via ZOOM."
+                "text": "Book via the \"Book a Consultation\" button on the website, or reach out at valentina@psynumerology.com or +380 96 815 8442. In English, the Numerology & Symbolism Audit is available in written format only, and a Private Coaching Session in English is possible only with an interpreter. Direct live (Zoom), audio, and written sessions are available in Ukrainian and Russian."
               }
             },
             {
               "@type": "Question",
-              "name": "What services does the life coach offer online?",
+              "name": "What services do you offer and what are the rates?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "I offer private coaching sessions, family systemic constellations, and numerology consultations with diagnostics and correction through symbolism. All sessions are held online via ZOOM."
+                "text": "Private Coaching Session (60 min) — $50; Systemic Constellations: Individual — $100, Group — $75, Representative — $15; Numerology & Symbolism Audit and Realignment — $150."
               }
             },
             {
               "@type": "Question",
-              "name": "What is Cognitive Behavioral Therapy (CBT)?",
+              "name": "Can I book coaching without numerology?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Cognitive Behavioral Therapy (CBT) is a method that helps change ingrained thinking and behavior. I use CBT in my work to help clients here and now."
+                "text": "Yes. Private mindset coaching, systemic constellations, and numerology & symbolism audits are separate services. You choose whether to focus purely on practical CBT-based coaching tools, constellations, or a symbolic numerology profile."
               }
             },
             {
               "@type": "Question",
-              "name": "What are family systemic constellations?",
+              "name": "How do you use CBT-based tools in coaching?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Family systemic constellations are a method of the systemic-phenomenological approach that allows going deep and seeing the root causes of life problems. I conduct individual and group constellations online."
+                "text": "CBT-informed mindset tools help you spot unhelpful thought patterns, step out of overthinking and self-criticism, and build practical habits you can apply right away in everyday life."
               }
             },
             {
               "@type": "Question",
-              "name": "What does a numerology consultation include?",
+              "name": "What are Systemic Constellations?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A numerology consultation includes a full numerological analysis, a short forecast for the year, and diagnostics and correction through symbolism. This comprehensive service helps you understand your strengths and directions for growth."
+                "text": "Systemic constellations are a reflective method that helps uncover hidden relationship and family dynamics behind recurring life patterns. Sessions are available online individually or in a group (in Ukrainian/Russian, or with an interpreter by prior arrangement)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is included in the Numerology & Symbolism Audit and Realignment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Delivered in written format in English, it includes a full numerological profile based on your date of birth, a focused yearly outlook, and personalized symbolic tools to support clarity and realignment."
               }
             }
           ]
@@ -512,7 +544,7 @@
                 <div class="service-card">
                     <h3 data-i18n="services.consultation.title">Private Coaching Session</h3>
                     <p class="service-price" data-i18n="services.consultation.price">50 USD / one hour</p>
-                    <p data-i18n="services.consultation.desc">online session via ZOOM</p>
+                    <p data-i18n="services.consultation.desc">Online via Zoom with an interpreter only (direct Zoom, audio, or written sessions are available in Ukrainian and Russian).</p>
                 </div>
                 <div class="service-card">
                     <h3 data-i18n="services.webinar.title">Constellations</h3>
@@ -523,7 +555,7 @@
                 <div class="service-card">
                     <h3 data-i18n="services.training.title">Numerology & Symbolism Audit and Realignment</h3>
                     <p class="service-price" data-i18n="services.training.price">150 USD</p>
-                    <p data-i18n="services.training.desc">A comprehensive written report that includes a full numerological profile, a strategic outlook for the year ahead, and symbolic tools for harmonizing your current state.</p>
+                    <p data-i18n="services.training.desc">Written format only — a comprehensive written report including a full numerological profile, a strategic yearly outlook, and symbolic realignment tools.</p>
                 </div>
             </div>
         </div>
@@ -542,38 +574,53 @@
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.diploma.title">Master's Degree in Practical Psychology</h3>
+                        <p class="qual-caption" data-i18n="qualifications.diploma.desc">Master's Degree in Psychology (Practical Psychology), Taras Shevchenko National University of Kyiv, 2022.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy VB TSh web.jpg" alt="Диплом магістра практичного психолога - Валентина Балацька, дипломований психолог Україна" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy VB TSh web.jpg" alt="Master's Diploma in Psychology of Valentyna Balatska, Taras Shevchenko National University of Kyiv, 2022" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.constellations.title">Family Systemic Constellations</h3>
+                        <p class="qual-caption" data-i18n="qualifications.constellations.desc">Systemic Family Constellations Consultant, Ukrainian Association of Systemic Constellations (UASR), 2024.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy VB constellations web.jpg" alt="Сертифікат системно-феноменологічного підходу - сімейні системні розстановки, розстановки Берта Хелінгера" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy VB constellations web.jpg" alt="Systemic Family Constellations Consultant Certificate, UASR, 2024" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.cbt.title">Cognitive Behavioral Therapy</h3>
+                        <p class="qual-caption" data-i18n="qualifications.cbt.desc">CPD Certificate in Cognitive Behavioral Therapy (anxiety, PTSD, OCD, experiential techniques), 180 hrs / 6 ECTS — UpPro School &amp; University of Central Europe, 2025.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy CBT development web.jpg" alt="Сертифікат когнітивно-поведінкової терапії КПТ - психолог, КПТ терапевт, cognitive behavioral therapy" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy CBT development web.jpg" alt="CPD Certificate in CBT (180 hours, 6 ECTS), UpPro School and University of Central Europe, 2025" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
                 <div class="qualification-item">
                     <div class="qual-content">
                         <h3 data-i18n="qualifications.membership.title">Cognitive-Behavioral Therapy (Professional Development)</h3>
+                        <p class="qual-caption" data-i18n="qualifications.membership.desc">CBT Consultant Specialization ("Basics of Cognitive-Behavioral Therapy"), 180 academic hours (6 ECTS), UpPro School, 2025.</p>
                         <div class="qual-diploma-image">
-                            <img src="/images/diplomas psy VB CBT web.jpg" alt="Сертифікат КПТ підвищення кваліфікації - когнітивно-поведінкова терапія, професійний психолог" class="diploma-photo" loading="lazy">
+                            <img src="/images/diplomas psy VB CBT web.jpg" alt="CBT Consultant Certificate (180 academic hours, 6 ECTS), UpPro School, 2025" class="diploma-photo" loading="lazy">
                         </div>
                     </div>
                 </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ethics-card">
+                <h3 class="ethics-title" data-i18n="ethics.title">Approach &amp; Professional Ethics</h3>
+                <ul class="ethics-list">
+                <li data-i18n="ethics.item1">Clear Scope of Practice. Private sessions are structured life coaching and mindset sessions informed by CBT-based tools and systemic constellations. Numerology and symbolism are offered strictly for self-reflection, clarity, and personal growth — never as fortune-telling or medical, legal, or financial advice. You choose which approach fits your goals.</li>
+                <li data-i18n="ethics.item2">Confidentiality &amp; Shared Responsibility. All sessions are private and judgment-free. I bring 100% commitment to my work as a practitioner while respecting your autonomy and responsibility for your own choices.</li>
+                <li data-i18n="ethics.item3">Not Clinical or Medical Care. Services offered on this site are personal coaching and self-reflection, not clinical psychotherapy, medical diagnosis, or psychiatric treatment. If you are experiencing a mental health crisis or medical condition, please seek support from a licensed healthcare professional or local emergency services.</li>
+                </ul>
             </div>
         </div>
     </section>
+
 
     <!-- Testimonials Section -->
     <section id="testimonials" class="section section-alt">
@@ -615,6 +662,65 @@
                         <img src="/images/IMG_7923.jpg" alt="Відгук клієнта" class="testimonial-image" loading="lazy">
                     </div>
                 </div>
+            </div>
+            <div class="testimonials-text-grid">
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card1.tag">Private Coaching · Emotional Regulation &amp; Confidence</div>
+                    <blockquote data-i18n="testimonials.card1.text">"A year of weekly sessions transformed how I handle stress and emotions. The intense anxiety episodes stopped, my sleep became deep and restful, and I learned to observe my emotions instead of getting overwhelmed by perfectionism and fear."</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card2.tag">Systemic Constellations</div>
+                    <blockquote data-i18n="testimonials.card2.text">"I attended constellations twice — once with my own request and once as a representative. Both times were spot on. I'm deeply grateful to Valentyna for how gently she uncovers core patterns and root causes."</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card3.tag">Peer Endorsement · Constellations</div>
+                    <blockquote data-i18n="testimonials.card3.text">"From the first minutes you feel a warm, calm, and grounded presence. Valentyna creates a safe space without pressure or judgment; her guidance is gentle yet precise, making even difficult topics manageable."</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card4.tag">Numerology &amp; Symbolism Audit</div>
+                    <blockquote data-i18n="testimonials.card4.text">"This session saved me so much time. I finally understand where to focus my energy instead of going in circles. The confusion is gone — everything clicked into place, and I feel clear about my next steps."</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card5.tag">Numerology Profile &amp; Realignment</div>
+                    <blockquote data-i18n="testimonials.card5.text">"Thank you for such an insightful reading — I was amazed at how accurately you highlighted every nuance. Right on cue, a new work collaboration came through, and the practices we discussed noticeably improved my relationships."</blockquote>
+                </article>
+                <article class="testimonial-text-card">
+                    <div class="testimonial-tag" data-i18n="testimonials.card6.tag">Mindset &amp; Career Growth</div>
+                    <blockquote data-i18n="testimonials.card6.text">"Over a year of working together, I gained a completely new perspective on my life, made bold changes, and tripled my income. You taught me how to raise my standards and hold my boundaries with confidence."</blockquote>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="faq.title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary data-i18n="faq.q1">How do I book a session and what formats are available?</summary>
+                    <p data-i18n="faq.a1">Book via the "Book a Consultation" button on the website, or reach out at valentina@psynumerology.com or +380 96 815 8442. In English, the Numerology &amp; Symbolism Audit is available in written format only, and a Private Coaching Session in English is possible only with an interpreter. Direct live (Zoom), audio, and written sessions are available in Ukrainian and Russian.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q2">What services do you offer and what are the rates?</summary>
+                    <p data-i18n="faq.a2">Private Coaching Session (60 min) — $50; Systemic Constellations: Individual — $100, Group — $75, Representative — $15; Numerology &amp; Symbolism Audit and Realignment — $150.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q3">Can I book coaching without numerology?</summary>
+                    <p data-i18n="faq.a3">Yes. Private mindset coaching, systemic constellations, and numerology &amp; symbolism audits are separate services. You choose whether to focus purely on practical CBT-based coaching tools, constellations, or a symbolic numerology profile.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q4">How do you use CBT-based tools in coaching?</summary>
+                    <p data-i18n="faq.a4">CBT-informed mindset tools help you spot unhelpful thought patterns, step out of overthinking and self-criticism, and build practical habits you can apply right away in everyday life.</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q5">What are Systemic Constellations?</summary>
+                    <p data-i18n="faq.a5">Systemic constellations are a reflective method that helps uncover hidden relationship and family dynamics behind recurring life patterns. Sessions are available online individually or in a group (in Ukrainian/Russian, or with an interpreter by prior arrangement).</p>
+                </details>
+                <details class="faq-item">
+                    <summary data-i18n="faq.q6">What is included in the Numerology &amp; Symbolism Audit and Realignment?</summary>
+                    <p data-i18n="faq.a6">Delivered in written format in English, it includes a full numerological profile based on your date of birth, a focused yearly outlook, and personalized symbolic tools to support clarity and realignment.</p>
+                </details>
             </div>
         </div>
     </section>
@@ -674,7 +780,7 @@
                 <div class="booking-option-card">
                     <h3 data-i18n="booking.consultation1.title">Private Coaching Session.</h3>
                     <p class="booking-price" data-i18n="booking.consultation1.price">Cost 50 USD.</p>
-                    <p class="booking-description" data-i18n="booking.consultation1.desc">online session via ZOOM</p>
+                    <p class="booking-description" data-i18n="booking.consultation1.desc">Online via Zoom with an interpreter only (direct Zoom, audio, or written sessions are available in Ukrainian and Russian).</p>
                     <div class="booking-badges">
                         <span class="booking-badge">🕐 <span data-i18n="booking.duration">60m</span></span>
                         <span class="booking-badge">📄 <span data-i18n="booking.confirmation">Confirmation required</span></span>
@@ -684,7 +790,7 @@
                 <div class="booking-option-card">
                     <h3 data-i18n="booking.consultation2.title">Numerology & Symbolism Audit and Realignment.</h3>
                     <p class="booking-price" data-i18n="booking.consultation2.price">Cost 150 USD</p>
-                    <p class="booking-description" data-i18n="booking.consultation2.desc">A comprehensive written report that includes a full numerological profile, a strategic outlook for the year ahead, and symbolic tools for harmonizing your current state.</p>
+                    <p class="booking-description" data-i18n="booking.consultation2.desc">Written format only — a comprehensive written report including a full numerological profile, a strategic yearly outlook, and symbolic realignment tools.</p>
                     <div class="booking-badges">
                         <span class="booking-badge">🕐 <span data-i18n="booking.duration">60m</span></span>
                         <span class="booking-badge">📄 <span data-i18n="booking.confirmation">Confirmation required</span></span>
